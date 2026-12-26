@@ -1,0 +1,67 @@
+{
+  "headline": "Olle",
+  "logo": "../logo.png",
+  "background": "color:#0D0D0D",
+  "menu": [
+    {
+      "icon": "live-tv",
+      "label": "TV ao Vivo",
+      "color": "#E50914",
+      "selection": {
+        "important": true,
+        "action": "focus",
+        "color": "#E50914"
+      },
+      "data": {
+        "type": "list",
+        "headline": "Canais ao Vivo",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,3",
+          "color": "#CC1A1A1A",
+          "borderColor": "#E50914",
+          "borderSize": 2
+        },
+        "items": [
+          {
+            "title": "Canal Exemplo 1"
+          }
+        ]
+      }
+    },
+    {
+      "icon": "movie",
+      "label": "Filmes",
+      "color": "#E50914",
+      "data": {
+        "type": "list",
+        "headline": "Catálogo de Filmes",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,3",
+          "color": "#CC1A1A1A",
+          "borderColor": "#E50914",
+          "borderSize": 2
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "tv",
+      "label": "Séries",
+      "color": "#E50914",
+      "data": {
+        "type": "list",
+        "headline": "Catálogo de Séries",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,3",
+          "color": "#CC1A1A1A",
+          "borderColor": "#E50914",
+          "borderSize": 2
+        },
+        "items": []
+      }
+    }
+  ]
+}
