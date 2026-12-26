@@ -17,7 +17,7 @@
         "items": [
           {
             "title": "Canal Teste ao Vivo",
-            "action": "video:https://mux.dev"
+            "action": "video:https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
           }
         ]
       }
