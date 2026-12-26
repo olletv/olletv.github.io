@@ -1,7 +1,7 @@
 {
   "name": "Olle",
   "version": "1.0.0",
-  "parameter": "menu:https://olletv.github.io/msx/menu.json",
-  "icon": "https://olletv.github.io/logo.png",
+  "parameter": "menu:https://github.io",
+  "icon": "https://github.io",
   "welcome": "Bem-vindo ao Olle"
 }
